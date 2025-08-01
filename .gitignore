@@ -1,0 +1,72 @@
+# Quartus II generated files
+*.bak
+*.cmp
+*.done
+*.eqn
+*.hex
+*.html
+*.jdi
+*.jpg
+*.mif
+*.pin
+*.pof
+*.ptf.*
+*.qar
+*.qarlog
+*.qws
+*.rpt
+*.smsg
+*.sof
+*.sopc_builder
+*.summary
+*.tcl
+*.txt # comment out to avoid removing text files
+*~
+*example*
+*sopc_*
+/.qsys_edit/
+/c5_pin_model_dump.txt
+/db/
+/greybox_tmp/
+/hc_output/
+/html_report/
+/incremental_db/
+/simulation/
+/timing/
+/testbench/
+/.Xil/
+
+# ModelSim generated files
+*.cr.mti
+*.mpf
+*.wlf
+work/
+transcript
+
+# Vivado generated files
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.gen/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+*.tmp
+*.temp
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# IDEs
+.vscode/
+.idea/
